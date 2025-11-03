@@ -1,0 +1,11 @@
+# Configurações do Banco de Dados
+DB_NAME=perfil
+DB_USER=root
+DB_PASSWORD=
+DB_HOST=localhost
+
+# Porta do servidor
+PORT=3000
+
+# Outras configurações
+NODE_ENV=development
